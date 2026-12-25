@@ -1,0 +1,4 @@
+Boundaries:testMajority() (gas: 709839)
+Suite:invariantAccounting() (runs: 64, calls: 2048, reverts: 2047)
+Suite:testFuzzVote(uint96) (runs: 1000, μ: 155051, ~: 155051)
+Suite:testWorkflow() (gas: 217221)
